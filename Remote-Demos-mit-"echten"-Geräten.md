@@ -64,7 +64,7 @@ Open Broadcaster Software (OBS) Studio ist ein Open-Source-Tool, hauptsächlich 
 In diesem konkreten Fall führt man den Kamera- und Geräte-Feed zu einem Feed zusammen:
 
 ![OBS Virtuelle Kamera](https://github.com/ASE-Projekte-WS-2021/ase-ws-21-konferenzassistent/blob/main/wiki/media/remote_demo_virtual_camera.gif)
-<p align="center"><i>OBS Studios "Virtuelle Kamera" in Kombination mit scrcpy, leider leichte Verzögerung zu bemerken</i></p>
+<p align="center"><i>OBS Studios "Virtuelle Kamera" in Kombination mit scrcpy, leider leichte Verzögerung zu bemerken (<a href="https://play.google.com/store/apps/details?id=net.androgames.compass">Kompass-App (öffnet Link zu Google Play Store)</a>)</i></p>
 
 Folgt hierfür folgenden Schritten:
 
