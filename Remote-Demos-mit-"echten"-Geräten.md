@@ -1,6 +1,6 @@
 # Remote-Demos mit „echten“ Geräten
 
-Wollt ihr den aktuellen Stand eurer App im Rahmen einer Videokonferenz präsentieren, so kommt, abhängig davon welche Art von App ihr entwickelt, die Verwendung eines Emulators zu nicht immer infrage, da die Demonstration auf einem physischen Gerät erfolgen muss. Beispiele für ein solches Szenario sind Anwendungsfälle, in denen bestimmte Hardware oder Sensorik eines physischen Gerätes, wie die Kamera, Bluetooth oder Beschleunigungssensor, zum Einsatz kommen. Die Demonstration soll trotzdem für alle Teilnehmer*innen gut sichtbar und nachvollziehbar sein.
+Wollt ihr den aktuellen Stand eurer App im Rahmen einer Videokonferenz präsentieren, so kommt, abhängig davon, welche Art von App ihr entwickelt, die Verwendung eines Emulators nicht immer infrage, da die Demonstration auf einem physischen Gerät erfolgen muss. Beispiele für ein solches Szenario sind Anwendungsfälle, in denen bestimmte Hardware oder Sensorik eines physischen Gerätes, wie die Kamera, Bluetooth oder Beschleunigungssensor, zum Einsatz kommen. Die Demonstration soll trotzdem für alle Teilnehmer*innen gut sichtbar und nachvollziehbar sein.
 
 ## Kamera-Setup
 
